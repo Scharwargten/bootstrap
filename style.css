@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul: #0a1f44;
+    --verde-principal: #1db954;
+    --verde-escuro: #14532d;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5fff8;
+}
+
+.navbar {
+    background: linear-gradient(90deg, var(--azul), var(--verde-escuro));
+}
+
+.navbar a {
+    color: white !important;
+}
+
+header {
+    background: linear-gradient(135deg, var(--azul), var(--verde-principal));
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.carousel {
+    margin-top: 20px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0,0,0,0.6);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+section {
+    padding: 50px 0;
+}
+
+h2 {
+    color: var(--verde-escuro);
+    margin-bottom: 30px;
+}
+
+.card {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.img-container {
+    position: relative;
+}
+
+.img-text {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
+
+footer {
+    background: linear-gradient(135deg, var(--azul), var(--verde-escuro));
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+footer h5 {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+footer p {
+    opacity: 0.9;
+    margin: 5px 0;
+}
+
+footer hr {
+    border-color: rgba(255,255,255,0.2);
+    margin: 30px 0;
+}
+
+.titulo-sobre {
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.sub-sobre {
+    color: #a8e6cf;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.descricao-sobre {
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+.sobre-img {
+    border-radius: 20px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.4);
+    max-height: 300px;
+    object-fit: cover;
+}
+
+.info-box {
+    margin-top: 30px;
+}
+
+.box {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.1);
+}
+
+.box h5 {
+    color: #1db954;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.copy {
+    text-align: center;
+    margin-top: 20px;
+    opacity: 0.7;
+}

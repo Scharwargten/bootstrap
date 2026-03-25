@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agendamento</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul: #0a1f44;
+    --verde-principal: #1db954;
+    --verde-escuro: #14532d;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5fff8;
+}
+
+header {
+    background: linear-gradient(135deg, var(--azul), var(--verde-principal));
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.formulario {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+}
+
+.formulario h1 {
+    text-align: center;
+    color: var(--verde-escuro);
+    margin-bottom: 20px;
+}
+
+.formulario input,
+.formulario select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.tipo-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.tipo-box input {
+    display: none;
+}
+
+.tipo-item {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+    background: #e6f9ee;
+    cursor: pointer;
+    font-weight: bold;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+
+.tipo-box input:checked + .tipo-item {
+    background: linear-gradient(90deg, #1db954, #16a34a);
+    color: white;
+    border: 2px solid #14532d;
+}
+
+.btn-custom {
+    background: linear-gradient(90deg, #1db954, #16a34a);
+    color: white !important;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    width: 100%;
+    font-weight: bold;
+    transition: 0.3s;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.btn-custom:hover {
+    background: linear-gradient(90deg, #16a34a, #14532d);
+    transform: scale(1.03);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Agendamento</h1>
+</header>
+
+<div class="container">
+  <form class="formulario" onsubmit="alert('Dados enviados com sucesso!')">
+
+    <h1>Cadastro</h1>
+
+    <div class="mb-3">
+      <label class="form-label">Nome Completo</label>
+      <input type="text" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Data</label>
+      <input type="date" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Forma de Pagamento</label>
+      <select class="form-select" required>
+        <option value="">Selecione</option>
+        <option>Débito</option>
+        <option>Crédito</option>
+        <option>Boleto</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Transporte</label>
+      <select class="form-select" required>
+        <option value="">Selecione</option>
+        <option>Ônibus</option>
+        <option>Micro Ônibus</option>
+        <option>Van</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Local de Embarque</label>
+      <input type="text" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Destino</label>
+      <input type="text" class="form-control" required>
+    </div>
+
+    <div class="mb-3">
+      <label>Tipo</label>
+      <div class="tipo-box">
+        <input type="radio" id="pf" name="tipo" value="Pessoa Física" required>
+        <label for="pf" class="tipo-item">Pessoa Física</label>
+
+        <input type="radio" id="empresa" name="tipo" value="Empresa">
+        <label for="empresa" class="tipo-item">Empresa</label>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-custom">Enviar</button>
+
+  </form>
+</div>
+
+</body>
+</html>
